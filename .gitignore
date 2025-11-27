@@ -1,0 +1,72 @@
+# Файлы данных
+*.json
+*.csv
+*.xlsx
+*.txt
+*.sqlite
+*.db
+
+# Исключения для файлов отчётов 
+!example*.json
+!example*.csv
+!template*.xlsx
+
+# Папка архива
+archive/
+
+# Экспортированные данные 
+exported_data.csv
+
+# Сгенерированные отчеты
+отчет_*.txt
+
+# Файлы операционных систем
+.DS_Store
+Thumbs.db
+
+# Файлы редакторов
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp
+*.temp
+
+# Резервные копии
+*.bak
+*.backup
+
+# Сетевые файлы/настройки 
+/kiosk/
+
+# Виртуальное окружение 
+venv/
+.env
